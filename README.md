@@ -1,2 +1,2 @@
-# crDroid-A15_Spes-
+# crDroid-A15_Spes
 cdroid A15 rom
